@@ -22,7 +22,7 @@
 		"version": "node bin/sync-version.js && git add mega-menu-block.php readme.txt"
 	},
 	"devDependencies": {
-		"@wordpress/env": "^12.0.0",
+		"@wordpress/env": "^12.4.1",
 		"@wordpress/scripts": "^37.0.0",
 		"raw-loader": "^4.0.2",
 		"typescript": "^5.9.3",
